@@ -1,5 +1,5 @@
 ## Hi! 👋
-Welcome to my portfolio.
+Welcome to my repo.
 
 ## Projects
 
