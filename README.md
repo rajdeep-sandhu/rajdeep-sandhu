@@ -3,7 +3,7 @@ Welcome to my repo.
 
 ## Projects
 
-- [Bike Share Demand Prediction: IMB Data Science with R Capstone Project](https://github.com/rajdeep-sandhu/ibm-r-capstone-bikeshare): Demand prediction for bike share services in Seoul using historical data combined with OpenWeather forecast data.
+- [Bike Share Demand Prediction: IBM Data Science with R Capstone Project](https://github.com/rajdeep-sandhu/ibm-r-capstone-bikeshare): Demand prediction for bike share services in Seoul using historical data combined with OpenWeather forecast data.
 - [Marimo Based Job Scraper](https://github.com/rajdeep-sandhu/marimo-job-scraper): Basic job scraper using marimo.
 - [Marimo Form Validation using Pydantic](https://github.com/rajdeep-sandhu/marimo-pydantic-example): Short tutorial/example on validating Marimo forms using Pydantic.
 - [LeetCode Solutions using Test Driven Development](https://github.com/rajdeep-sandhu/leetcode): Leetcode solution examples illustrating Test Driven Development in C#, Python, and Rust. 
